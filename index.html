@@ -1,38 +1,106 @@
 <!doctype html>
-<html lang="es">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Racing Online Club</title>
-<meta name="description" content="Racing Online Club (ROC): comunidad de simracing desde 2006.">
-<style>
-  :root { --bg:#0b0d10; --panel:#14171c; --border:#252a31; --text:#e8eaed; --muted:#9aa3ad; --accent:#e10600; }
-  * { box-sizing:border-box; }
-  body { margin:0; min-height:100vh; display:flex; align-items:center; justify-content:center; background:var(--bg); color:var(--text); font:16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; padding:24px 16px; }
-  main { max-width:620px; text-align:center; }
-  img { width:min(360px, 80vw); height:auto; }
-  h1 { font-size:1.8rem; margin:10px 0 4px; text-transform:uppercase; letter-spacing:-.5px; }
-  p { color:var(--muted); }
-  .boton { display:inline-block; margin:18px 0 26px; background:var(--accent); color:#fff; text-decoration:none; font-weight:700; padding:12px 22px; border-radius:8px; }
-  nav a { color:#ff6b5a; margin:0 10px; font-size:14px; }
-  .publicacion { background:var(--panel); border:1px solid var(--border); border-radius:10px; padding:18px 20px 4px; margin:0 0 22px; }
-  .publicacion h2 { font-size:1.15rem; margin:0 0 6px; }
-  .publicacion p { font-size:15px; margin:0; }
-  .boton.secundario { background:transparent; border:2px solid var(--accent); margin:14px 0 16px; }
-</style>
+<title>Racing Online Club · Sim racing community since 2006</title>
+<meta name="description" content="Racing Online Club (ROC) is a sim racing community running online championships, hotlap leaderboards, live timing and race broadcasts since 2006.">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:title" content="Racing Online Club">
+<meta property="og:image" content="https://coletrickle2025.github.io/roc/icono-roc.png">
+<link rel="stylesheet" href="estilo.css">
 </head>
 <body>
-<main>
-  <img src="logo-roc.png" alt="Racing Online Club">
-  <h1>Racing Online Club</h1>
-  <p>Comunidad de simracing desde 2006: campeonatos online, tiempos de vuelta, resultados y retransmisiones en directo de nuestras carreras.</p>
-  <a class="boton" href="https://panel.racingonlineclub.com/">Ir a la web de ROC</a>
-  <section class="publicacion">
-    <h2>Panel de publicación de ROC</h2>
-    <p>Los administradores del club publican desde aquí los clips de nuestras carreras en las redes sociales del club (TikTok, Instagram y Facebook): se conecta la cuenta oficial de ROC con «Iniciar sesión con TikTok» y cada clip se envía con sus ajustes de privacidad.</p>
-    <a class="boton secundario" href="https://panel.racingonlineclub.com/admin-redes.php">Panel de publicación de ROC</a>
-  </section>
-  <nav><a href="privacidad.html">Política de privacidad</a> · <a href="condiciones.html">Condiciones de uso</a></nav>
-</main>
+
+<header class="top"><div class="in">
+  <a class="marca" href="./"><img src="icono-roc.png" alt="ROC">Racing Online Club</a>
+  <nav class="menu">
+    <a href="#about">About</a>
+    <a href="#what-we-do">What we do</a>
+    <a href="#join">Join</a>
+    <a href="#social">Social media</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</div></header>
+
+<div class="hero">
+  <div>
+    <h1>Racing <span>Online</span> Club</h1>
+    <p>A Spanish-speaking sim racing community since 2006. We organise online championships on rFactor 2 and Assetto Corsa, keep hotlap leaderboards, run live timing on our own servers and broadcast our races every week.</p>
+    <div class="botones">
+      <a class="boton" href="https://panel.racingonlineclub.com/hotlaps.html">See hotlaps &amp; results</a>
+      <a class="boton sec" href="https://discord.gg/7qhTMZ2Uhh" rel="noopener">Join our Discord</a>
+    </div>
+  </div>
+  <img src="icono-roc.png" alt="Racing Online Club logo">
+</div>
+
+<section class="bloque" id="about">
+  <h2>About ROC</h2>
+  <p class="intro">Racing Online Club started in 2006 as a group of friends racing on PC simulators. Today it is a non-profit community with its own race servers, a website with lap times and results, and a weekly race calendar. Taking part is free.</p>
+  <div class="cifras">
+    <div class="cifra"><b>2006</b><span>racing together since</span></div>
+    <div class="cifra"><b>2</b><span>simulators: rFactor 2 &amp; Assetto Corsa</span></div>
+    <div class="cifra"><b>Weekly</b><span>races and broadcasts</span></div>
+    <div class="cifra"><b>Free</b><span>non-profit community</span></div>
+  </div>
+</section>
+
+<section class="bloque" id="what-we-do">
+  <h2>What we do</h2>
+  <p class="intro">Everything is published on our community website, <a href="https://panel.racingonlineclub.com/hotlaps.html">panel.racingonlineclub.com</a>.</p>
+  <div class="rejilla">
+    <div class="tarjeta"><h3>Championships</h3><p>Season-long online championships with a calendar of rounds, race results, points and final standings.</p></div>
+    <div class="tarjeta"><h3>Hotlaps</h3><p>Leaderboards with the best lap of every driver on each track and car, updated automatically from our servers.</p></div>
+    <div class="tarjeta"><h3>Live timing</h3><p>Follow every session in real time: positions, gaps, sectors and a live track map.</p></div>
+    <div class="tarjeta"><h3>Driver ranking &amp; profiles</h3><p>A ranking built from race results, plus a profile and garage page for every driver.</p></div>
+    <div class="tarjeta"><h3>Race reports</h3><p>After each round we publish a race report with the key moments, posted on our Discord server.</p></div>
+    <div class="tarjeta"><h3>Broadcasts &amp; clips</h3><p>Races are broadcast live and short clips of the best moments are shared on our social media.</p></div>
+  </div>
+</section>
+
+<section class="bloque" id="join">
+  <h2>How to join</h2>
+  <ol class="pasos">
+    <li>Join our <a href="https://discord.gg/7qhTMZ2Uhh" rel="noopener">Discord server</a> and say hello.</li>
+    <li>Check the race calendar and the <a href="https://panel.racingonlineclub.com/reglamento.php">community rules</a>.</li>
+    <li>Set some laps on our servers: your times appear on the <a href="https://panel.racingonlineclub.com/hotlaps.html">hotlaps page</a>.</li>
+    <li>Sign up for the next championship round and race with us.</li>
+  </ol>
+</section>
+
+<section class="bloque" id="social">
+  <h2>Social media</h2>
+  <p class="intro">We share results, standings, race previews and short race clips on the club's official accounts.</p>
+  <div class="rejilla">
+    <div class="tarjeta"><h3>TikTok</h3><p><a href="https://www.tiktok.com/@racingonlineclub" rel="noopener">@racingonlineclub</a> · short clips of our races.</p></div>
+    <div class="tarjeta"><h3>Instagram</h3><p><a href="https://www.instagram.com/racingonlineclub/" rel="noopener">@racingonlineclub</a> · daily posts, stories and reels.</p></div>
+    <div class="tarjeta"><h3>YouTube</h3><p><a href="https://www.youtube.com/user/RacingOnlineClub" rel="noopener">RacingOnlineClub</a> · full race broadcasts.</p></div>
+    <div class="tarjeta"><h3>Discord</h3><p><a href="https://discord.gg/7qhTMZ2Uhh" rel="noopener">Our server</a> · community chat, race reports and announcements.</p></div>
+  </div>
+  <div class="tarjeta" style="margin-top:16px">
+    <h3>How our website uses TikTok</h3>
+    <p>Our website includes a publishing tool used only by the club's administrators. They connect the club's official TikTok account with "Log in with TikTok" and upload short clips of our own races to that account, choosing the privacy settings for each video. The tool does not access any other user's account or data. See our <a href="privacy.html">Privacy Policy</a> and <a href="terms.html">Terms of Service</a>.</p>
+  </div>
+</section>
+
+<section class="bloque" id="contact">
+  <h2>Contact</h2>
+  <p class="intro">For any question or request (including data or content removal), write to the administrators on our <a href="https://discord.gg/7qhTMZ2Uhh" rel="noopener">Discord server</a>. You can also message us on <a href="https://www.instagram.com/racingonlineclub/" rel="noopener">Instagram</a>.</p>
+</section>
+
+<footer><div class="in">
+  <img src="icono-roc.png" alt="ROC">
+  <span>© 2006–2026 Racing Online Club</span>
+  <nav>
+    <a href="privacy.html">Privacy Policy</a>
+    <a href="terms.html">Terms of Service</a>
+    <a href="privacidad.html">Privacidad (ES)</a>
+    <a href="condiciones.html">Condiciones (ES)</a>
+  </nav>
+</div></footer>
+
 </body>
 </html>
